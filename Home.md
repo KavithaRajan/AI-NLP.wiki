@@ -18,9 +18,11 @@ We are now inside the Python shell. Type the following to download the data:
 `>>> nltk.download()`
 
 Use a package called gensim. It's a robust semantic modeling library that's useful for many applications. You can install it by running the following command on your Terminal:
+
 ``$ pip3 install gensim
 
 Another package needed called pattern for gensim to function properly. Install it by running the following command on your Terminal:
+
 ``$ pip3 install pattern
 
 Now we can do the various processes in NLP starting from Tokenization to topic modeling. The sample programs to implement them are given in codes.  
