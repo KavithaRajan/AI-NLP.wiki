@@ -27,7 +27,8 @@ Another package needed called pattern for gensim to function properly. Install i
 
 Now we can do the various processes in NLP starting from Tokenization to topic modeling. The sample programs to implement them are given in codes.  
 
-
+Program 1) tokenizer.py   - tokenizing text data
+Program 2)                - Converting words to their base forms using stemming
 
 
 
